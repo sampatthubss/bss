@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hero Carousel — Top-aligned with Navbar</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/swiper@11/swiper-bundle.min.css"
+    />
+    <style>
+      :root {
+        --hero-max-h: min(88vh, 780px);
+        /* Where the arrows sit vertically (percentage from the top of the slide) */
+        --controls-y: 50%;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        background: #ffffff;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica,
+          Arial;
+        color: #111;
+      }
+
+      /* ===== Nav ===== */
+      header {
+        background: #fff;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+      }
+      .nav {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0.75rem 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+      .brand {
+        font-weight: 700;
+        letter-spacing: 0.2px;
+      }
+      nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 1rem;
+      }
+      nav a {
+        text-decoration: none;
+        color: #1f2937;
+        padding: 0.5rem 0.25rem;
+      }
+      nav a:hover {
+        color: #0b3a8d;
+      }
+      .menu-btn {
+        display: none;
+        border: 0;
+        background: #f3f4f6;
+        padding: 0.5rem 0.6rem;
+        border-radius: 0.5rem;
+      }
+      @media (max-width: 800px) {
+        nav ul {
+          display: none;
+        }
+        .menu-btn {
+          display: inline-block;
+        }
+        nav[aria-expanded="true"] ul {
+          display: grid;
+          gap: 0.5rem;
+          padding: 0.5rem 0 0;
+        }
+        .nav {
+          flex-wrap: wrap;
+        }
+      }
+
+      /* ===== Hero / Carousel ===== */
+      .hero {
+        background: #fff;
+      }
+      .swiper {
+        height: var(--hero-max-h);
+      }
+      .swiper-slide {
+        position: relative;
+        height: 100%;
+        background: #fff;
+        overflow: hidden;
+      }
+      .slide-media {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        align-items: start;
+        justify-items: center; /* top-align image */
+      }
+      .slide-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain; /* no cropping; change to 'cover' for edge-to-edge */
+        object-position: top center; /* press to top */
+      }
+
+      /* ===== Swiper controls: edge-aligned, transparent ===== */
+
+      .swiper-button-prev,
+      .swiper-button-next {
+        top: var(--controls-y);
+        transform: translateY(-50%);
+        background: transparent; /* fully transparent so no masking */
+        box-shadow: none;
+        width: 42px;
+        height: 42px;
+        border-radius: 999px;
+        border: none;
+      }
+      /* Pin to edges with small gutters */
+      .swiper-button-prev {
+        left: 10px;
+        right: auto;
+      }
+      .swiper-button-next {
+        right: 10px;
+        left: auto;
+      }
+
+      /* Use icon only; add subtle glow for contrast on busy images */
+      .swiper-button-prev:after,
+      .swiper-button-next:after {
+        font-size: 18px;
+        color: #fff;
+        text-shadow: 0 0 6px rgba(0, 0, 0, 0.45), 0 0 12px rgba(0, 0, 0, 0.35);
+      }
+
+      /* Larger gutters on wider screens */
+      @media (min-width: 768px) {
+        .swiper-button-prev {
+          left: 16px;
+        }
+        .swiper-button-next {
+          right: 16px;
+        }
+      }
+
+      /* On phones, the image often doesn’t fill the slide height.
+       Move the arrows higher so they stay over the banner, not in the white area. */
+      @media (max-width: 600px) {
+        :root {
+          --controls-y: 25%;
+        } /* tweak if you want them even higher/lower */
+      }
+
+      .swiper-pagination-bullet {
+        opacity: 0.4;
+      }
+      .swiper-pagination-bullet-active {
+        opacity: 1;
+      }
+
+      @media (max-width: 768px) {
+        :root {
+          --hero-max-h: min(80vh, 720px);
+        }
+      }
+      main {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1rem 3rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Simple responsive navbar -->
+    <header>
+      <div class="nav">
+        <div class="brand">YourBrand</div>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-controls="mainNav"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+        <nav id="mainNav" aria-expanded="false">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About MCS</a></li>
+            <li><a href="#">Methodist Message</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Carousel -->
+    <section class="hero" aria-label="Homepage highlights">
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="slide-media">
+              <img
+                src="./MCS-THN-Banner-v2.png"
+                alt="The Healing Nation — Loving Our Neighbours Loving Our Nation"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-media">
+              <img
+                src="./mm-atw_web.png"
+                alt="At the well — An advice column"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-media">
+              <img
+                src="./carousel-4-training-1280.jpg"
+                alt="Your gateway to the Methodist world"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-media">
+              <img
+                src="./MM-OCTOBER-2025-ISSUE-OUT-NEW-WEB-2480X1240-2.png"
+                alt="Faith and Grief — October 2025 Issue"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-media">
+              <img
+                src="./msp-videos.png"
+                alt="The Methodist Social Principles — A new video series"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-media">
+              <img
+                src="./restoration-ebook-benny-bong_web-scaled.png"
+                alt="Restoration — Free downloadable e-book"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <button class="swiper-button-prev" aria-label="Previous slide"></button>
+        <button class="swiper-button-next" aria-label="Next slide"></button>
+      </div>
+    </section>
+
+    <main>
+      <p>Page content…</p>
+    </main>
+
+    <script src="https://unpkg.com/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      const prefersReduced = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+      new Swiper(".swiper", {
+        loop: true,
+        pagination: { el: ".swiper-pagination", clickable: true },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        autoplay: prefersReduced
+          ? false
+          : { delay: 6000, disableOnInteraction: false },
+        a11y: { enabled: true },
+      });
+
+      const menuBtn = document.getElementById("menuBtn");
+      const mainNav = document.getElementById("mainNav");
+      menuBtn.addEventListener("click", () => {
+        const open = mainNav.getAttribute("aria-expanded") === "true";
+        mainNav.setAttribute("aria-expanded", String(!open));
+        menuBtn.setAttribute("aria-expanded", String(!open));
+      });
+    </script>
+  </body>
+</html>

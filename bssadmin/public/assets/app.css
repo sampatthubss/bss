@@ -1,0 +1,727 @@
+:root {
+  --sidebar-w: 220px;
+  --sidebar-w-sm: 72px;
+  --topbar-h: 56px;
+}
+body {
+  overflow-x: hidden;
+  background: #f6f7fb;
+}
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--sidebar-w);
+  background: #212529;
+  color: #fff;
+  padding: 12px 10px;
+  z-index: 1030;
+  transition: width 0.2s;
+}
+.brand {
+  height: var(--topbar-h);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 0.25rem;
+  margin-bottom: 0.25rem;
+}
+.brand .logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #0d6efd;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+.brand .text {
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+.sidebar.collapsed .brand .text {
+  display: none;
+}
+.sidebar .nav-link {
+  color: #adb5bd;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  white-space: nowrap;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  color: #fff;
+  background: #343a40;
+}
+.sidebar .nav-link .label {
+  flex: 1;
+}
+.sidebar.collapsed .nav-link .label {
+  display: none;
+}
+.content {
+  margin-left: var(--sidebar-w);
+  transition: margin-left 0.2s;
+  /* min-height: 100vh; */
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  height: var(--topbar-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background: #fff;
+  border-bottom: 1px solid #e9ecef;
+  z-index: 1020;
+}
+/* .hamburger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 0;
+  font-size: 1.25rem;
+} */
+.app-footer {
+  padding: 16px;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+.card.kpi h2 {
+  margin: 0;
+  font-weight: 800;
+}
+.table thead th {
+  white-space: nowrap;
+}
+.card.shadow-sm {
+  border: 0;
+  border-radius: 0.75rem;
+}
+/* ====== Custom Theme Tokens ====== */
+:root {
+  --soft-bg: #dcf0fa; /* light gray-blue background */
+  --soft-bg-alt: #f5f8fa; /* optional slightly darker shade */
+  --card-bg: #d1dff6; /* light gray-blue background */
+  --card-bg-alt: #c99e87;
+}
+
+/* Utility class to apply soft background */
+.bg-soft {
+  background-color: var(--soft-bg) !important;
+}
+
+/* Alternate */
+.bg-soft-alt {
+  background-color: var(--soft-bg-alt) !important;
+}
+
+/* ====== Custom Soft Cards ====== */
+.bg-soft {
+  background-color: var(--soft-bg) !important;
+}
+
+/* ====== KPI Card Accents ====== */
+.kpi-card {
+  background-color: var(--soft-bg);
+  border: 0;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  border-left: 6px solid transparent;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Accent borders */
+.kpi-donations {
+  border-left-color: #28a745;
+} /* green */
+.kpi-campaigns {
+  border-left-color: #ffc107;
+} /* yellow */
+.kpi-unassigned {
+  border-left-color: #dc3545;
+} /* red */
+.kpi-donors {
+  border-left-color: #0d6efd;
+} /* blue */
+
+/* Optional: accent icon color */
+.kpi-card .kpi-icon {
+  font-size: 2rem;
+  margin-right: 10px;
+}
+.kpi-donors .kpi-icon {
+  color: #0d6efd;
+}
+.kpi-donations .kpi-icon {
+  color: #28a745;
+}
+.kpi-campaigns .kpi-icon {
+  color: #ffc107;
+}
+.kpi-unassigned .kpi-icon {
+  color: #dc3545;
+}
+
+/* ===== Theme tokens (already have --soft-bg) ===== */
+:root {
+  --soft-bg: #f9fbfd;
+  --accent-1: #e9f2ff; /* blue-ish mist */
+  --accent-2: #f4fff2; /* green-ish mist (optional) */
+  --card-radius: 14px;
+}
+
+/* ===== Typography ===== */
+body {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 0.95rem;
+  color: #1f2937; /* slate-800 */
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: 0.1px;
+}
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1d4ed8;
+} /* blue-700 */
+
+/* ===== Section card (YDC-like block with soft background) ===== */
+.section-card {
+  background: var(--soft-bg);
+  border: 0;
+  border-radius: var(--card-radius);
+  padding: 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  position: relative;
+}
+
+/* Right-side soft accent (subtle gradient wash) */
+.section-card.accent::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    100deg,
+    rgba(0, 0, 0, 0) 65%,
+    var(--accent-1) 85%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  pointer-events: none;
+}
+
+/* Inner white panel (useful when a section needs white content) */
+.section-inner {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+/* KPI cards already created; match YDC spacing */
+.kpi-card {
+  border-radius: 12px;
+  padding-top: 2px;
+}
+
+/* Table wrapper to look tidy inside section-card */
+.table-wrap {
+  background: #fff;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+/* Quick links pill buttons */
+.quick-pill {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  padding: 6px 12px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+.quick-pill:hover {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+.quick-pill i {
+  font-size: 1rem;
+  color: #2563eb;
+} /* icon blue */
+
+/* Main dashboard background */
+.main-content {
+  background-color: #dcf0fa; /* light bluish-gray */
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* Ensure cards stand out */
+.section-card,
+.card {
+  background-color: #fff;
+}
+/* Gradient accent for Welcome section */
+.section-card.hero {
+  background: linear-gradient(90deg, #ffffff 0%, #f3f6fb 70%, #e0ebff 100%);
+  border: 0;
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+/* Ensure quick pills and text stay visible */
+.section-card.hero .section-title {
+  color: #1d4ed8; /* Bootstrap blue-700 */
+}
+.section-card.hero .text-muted {
+  color: #4b5563; /* gray-600 */
+}
+.section-card.hero.green {
+  background: linear-gradient(90deg, #ffffff 0%, #f3faf7 70%, #d1fae5 100%);
+}
+.section-card.hero.orange {
+  background: linear-gradient(90deg, #ffffff 0%, #fff7ed 70%, #ffedd5 100%);
+}
+.section-card.hero.gray {
+  background: linear-gradient(90deg, #ffffff 0%, #f8fafc 70%, #e5e7eb 100%);
+}
+/* --- Dashboard clarity enhancements --- */
+
+/* Softer page background */
+.content {
+  background: linear-gradient(180deg, #f6f9fc 0%, #eef2f8 100%);
+}
+
+/* Section cards with subtle gradients (distinct per block) */
+.section-card {
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 0.5rem 1.25rem rgba(13, 27, 42, 0.05);
+}
+
+/* Existing semantic classes now get gradients */
+.section-card.green {
+  background: linear-gradient(180deg, #e9f7ef 0%, #f5fbf7 75%);
+}
+.section-card.orange {
+  background: linear-gradient(180deg, #fff3e6 0%, #fff8f0 75%);
+}
+.section-card.blue {
+  background: linear-gradient(180deg, #e8f0ff 0%, #f5f8ff 75%);
+}
+.section-card.purple {
+  background: linear-gradient(180deg, #f3e9ff 0%, #faf5ff 75%);
+}
+
+/* KPI cards: add thin colored left borders for fast scanning */
+.kpi-card {
+  border-left: 4px solid rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+.kpi-card.kpi-donors {
+  border-left-color: #0d6efd;
+}
+.kpi-card.kpi-donations {
+  border-left-color: #198754;
+}
+.kpi-card.kpi-campaigns {
+  border-left-color: #fd7e14;
+}
+.kpi-card.kpi-unassigned {
+  border-left-color: #dc3545;
+}
+
+/* Sidebar brand tuned for org code */
+.sidebar .brand .logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  background: #0b0d12;
+  color: #ffcc80;
+}
+.sidebar .brand .text {
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #ffcc80;
+  font-size: 0.9rem;
+}
+/* donations list actions */
+.act-cell {
+  width: 48px;
+  text-align: center;
+}
+.dot-btn {
+  line-height: 1;
+}
+.action-menu {
+  min-width: 180px;
+  border-radius: 0.75rem;
+  padding: 0.35rem;
+  z-index: 1080; /* on top of table shadows */
+}
+.action-menu .dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.75rem;
+}
+/* --- Senior-friendly form styles --- */
+.form-friendly .form-control,
+.form-friendly .form-select,
+.form-friendly .input-group .form-control {
+  border-color: #6c757d !important; /* clearer border */
+  border-width: 1.5px;
+  background-color: #fff;
+}
+
+.form-friendly .form-control:focus,
+.form-friendly .form-select:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+  border-color: #0d6efd !important;
+}
+
+/* Compact vertical rhythm */
+.form-friendly.form-compact .card-body > * {
+  margin-bottom: 0.5rem;
+}
+.form-friendly.form-compact .row.g-3,
+.form-friendly.form-compact .row.g-2 {
+  --bs-gutter-y: 0.4rem;
+}
+
+/* Sticky action bar on wide screens */
+.form-actions-sticky {
+  position: sticky;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #fff 40%);
+  padding-top: 0.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.075);
+  z-index: 5;
+}
+
+/* Small icon buttons */
+.btn-ico {
+  padding: 0.375rem 0.5rem;
+  line-height: 1;
+}
+/* Soften field borders + focus ring */
+.form-friendly .form-control,
+.form-friendly .form-select,
+.form-friendly .input-group .form-control {
+  border-color: #adb5bd !important; /* was #6c757d */
+  border-width: 1.25px; /* was 1.5px */
+}
+
+.form-friendly .form-control:focus,
+.form-friendly .form-select:focus {
+  box-shadow: 0 0 0 0.18rem rgba(13, 110, 253, 0.12);
+  border-color: #7aa7f6 !important;
+}
+#receiptModal .modal-body {
+  background: #f8f9fa;
+}
+#receiptModal .modal-body {
+  min-height: 60vh;
+}
+/* Sidebar base */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--sidebar-w);
+  /* width: 200px; */
+  min-height: 100vh;
+  background: #f8f9fa; /* light gray blend */
+  border-right: 1px solid #dee2e6;
+  padding: 1rem 0.5rem;
+  /* transition: all 0.3s ease-in-out; */
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05); /* subtle wow */
+  transition: width 0.2s ease;
+}
+
+/* Brand section */
+.sidebar .brand {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0 0.5rem;
+}
+
+.sidebar .brand .logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #007bff, #6610f2);
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.5rem;
+}
+
+.sidebar .brand .text {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Links */
+.sidebar .nav-link {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  margin: 0.15rem 0;
+  color: #495057;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sidebar .nav-link i {
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+/* Hover + Active */
+.sidebar .nav-link:hover {
+  background: rgba(0, 123, 255, 0.1);
+  color: #007bff;
+}
+
+.sidebar .nav-link.active {
+  background: #007bff;
+  color: #fff;
+}
+.sidebar .nav-link.active i {
+  color: #fff;
+}
+/* Sidebar brand */
+#sidebar .brand {
+  padding: 1rem 0.5rem;
+}
+
+#sidebar .brand-logo {
+  max-width: 60px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+#sidebar .org-name {
+  font-weight: 900;
+  font-size: 13px;
+  color: #333;
+  white-space: nowrap;
+}
+
+/* Collapsed sidebar state */
+body.sidebar-collapsed #sidebar .org-name {
+  display: none; /* hide org name */
+}
+
+body.sidebar-collapsed #sidebar .brand-logo {
+  max-width: 40px; /* smaller logo */
+}
+/* Make the switch and label more visible */
+#flt_unassigned.form-check-input {
+  width: 2.5em;
+  height: 1.5em;
+  cursor: pointer;
+}
+#flt_unassigned:checked {
+  background-color: #dc3545; /* Bootstrap "danger" red */
+  border-color: #dc3545;
+}
+label[for="flt_unassigned"] {
+  cursor: pointer;
+}
+/* Filter bar styling */
+.filter-bar {
+  background: #f8f9fa; /* subtle light gray (Bootstrap bg-light) */
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+}
+
+/* Labels: darker + bold for clarity */
+.filter-bar .form-label {
+  font-weight: 600;
+  color: #343a40; /* dark gray */
+}
+
+/* Inputs and selects: slightly stronger borders */
+.filter-bar .form-control,
+.filter-bar .form-select {
+  border: 2px solid #adb5bd;
+  border-radius: 0.375rem;
+}
+.filter-bar .form-control:focus,
+.filter-bar .form-select:focus {
+  border-color: #0d6efd; /* Bootstrap primary */
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Buttons row */
+.filter-bar .btn {
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+}
+.filter-bar .btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+.filter-bar .btn-outline-secondary {
+  border: 2px solid #6c757d;
+  color: #6c757d;
+  background: #fff;
+}
+.filter-bar .btn-outline-secondary:hover {
+  background: #6c757d;
+  color: #fff;
+}
+/* Single source of truth: collapsed state */
+body.sidebar-collapsed .sidebar {
+  width: var(--sidebar-w-sm);
+}
+body.sidebar-collapsed .content {
+  margin-left: var(--sidebar-w-sm);
+}
+
+/* Hide long labels when collapsed */
+body.sidebar-collapsed .sidebar .label,
+body.sidebar-collapsed #sidebar .org-name,
+body.sidebar-collapsed .brand .text {
+  display: none;
+}
+
+/* Optional: shrink logo when collapsed */
+body.sidebar-collapsed #sidebar .brand-logo {
+  max-width: 40px;
+}
+
+/* Accessibility: keep the hamburger looking the same */
+.hamburger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 0;
+  font-size: 1.25rem;
+}
+
+/* === Global checkbox tuning === */
+:root {
+  --check-size: 1.15rem; /* tweak once to scale everywhere */
+  --check-accent: #212529; /* dark gray / near black */
+}
+
+/* Only standard checkboxes (avoid switches) */
+.form-check:not(.form-switch) .form-check-input[type="checkbox"] {
+  width: var(--check-size);
+  height: var(--check-size);
+  accent-color: var(--check-accent); /* modern browsers */
+  border: 2px solid var(--check-accent);
+  background-color: #fff;
+}
+
+/* Checked state: darker fill + border */
+.form-check:not(.form-switch) .form-check-input[type="checkbox"]:checked {
+  background-color: var(--check-accent);
+  border-color: var(--check-accent);
+}
+
+/* Focus ring: visible but not screaming */
+.form-check:not(.form-switch) .form-check-input[type="checkbox"]:focus {
+  box-shadow: 0 0 0 0.25rem rgba(33, 37, 41, 0.25);
+  border-color: #111;
+}
+
+/* Hover hint */
+.form-check:not(.form-switch) .form-check-input[type="checkbox"]:hover {
+  filter: brightness(0.95);
+}
+
+/* Disabled: keep contrast but look inactive */
+.form-check:not(.form-switch) .form-check-input[type="checkbox"]:disabled {
+  border-color: #6c757d;
+  background-color: #e9ecef;
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+/* Slightly improve label hit-area/alignment */
+.form-check .form-check-input[type="checkbox"] + .form-check-label {
+  margin-left: 0.25rem;
+  cursor: pointer;
+}
+
+/* High-contrast users get a thicker border automatically */
+@media (prefers-contrast: more) {
+  .form-check:not(.form-switch) .form-check-input[type="checkbox"] {
+    border-width: 3px;
+  }
+}
+/* Make privilege checkboxes darker and clearer */
+.priv-overrides .form-check-input {
+  accent-color: #212529; /* dark gray/near-black */
+  border-color: #212529; /* darker border */
+  border-width: 2px; /* more visible box */
+  width: 1.1rem; /* slightly larger hit area */
+  height: 1.1rem;
+  background-color: #fff; /* keep box white */
+}
+
+.priv-overrides .form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(33, 37, 41, 0.25); /* darker focus halo */
+  border-color: #111;
+}
+
+.priv-overrides .form-check-input:checked {
+  background-color: #111; /* darker fill when checked */
+  border-color: #111;
+}
+@media (prefers-contrast: more) {
+  .priv-overrides .form-check-input {
+    border-width: 3px;
+  }
+}
+.password-toggle .form-control {
+  border-right: 0;
+}
+.password-toggle .btn {
+  border-left: 0;
+}
