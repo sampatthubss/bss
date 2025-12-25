@@ -1,0 +1,26 @@
+[
+  {
+    "folder": "assets/img/blog",
+    "name": "blog-orphanage",
+    "title": "Orphanage",
+    "description": "At present Sampatthu is running very well & we have initiated measures to make Sampatthu the best hostel for under-privileged children. We provide food, shelter, clothing, education, and medical care free of cost.",
+    "alt": "Orphanage",
+    "href": ""
+  },
+  {
+    "folder": "assets/img/blog",
+    "name": "blog-cultural",
+    "title": "Cultural centre",
+    "description": "Apart from bringing up the children, we have made Sampatthu a cultural center too—running free activities for women and children in the neighbourhood.",
+    "alt": "Cultural centre",
+    "href": ""
+  },
+  {
+    "folder": "assets/img/blog",
+    "name": "blog-training",
+    "title": "Computer Training & Job placement",
+    "description": "Free computer application training for undergraduates and graduates, especially from rural areas—3-month courses with placement support.",
+    "alt": "Computer Training & Job placement",
+    "href": ""
+  }
+]

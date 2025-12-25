@@ -1,0 +1,94 @@
+{
+  "Events": [
+    {
+      "day": "02",
+      "month-year": "Nov 2025",
+      "title": "Monthly Musical Program",
+      "description": "We conduct a musical evening every month and invite all our donors.",
+      "location": "170, 7th main, 5th Cross, Narayana Nagar, Near Mango Grove Apartment, B.C.M.C Layout, Bengaluru - 560062",
+      "duration": "6:00 PM – 7:00 PM",
+      "status": ""
+    },
+    {
+      "day": "31",
+      "month-year": "Oct 2025",
+      "title": "Dental Camp",
+      "description": "A dentist is invited to check all our children.",
+      "location": "170, 7th main, 5th Cross, Narayana Nagar, Near Mango Grove Apartment, B.C.M.C Layout, Bengaluru - 560062",
+      "duration": "All Day",
+      "status": ""
+    },
+    {
+      "day": "23",
+      "month-year": "Nov 2024",
+      "title": "Donors Meet (2024)",
+      "description": "All donors met to review completed and upcoming activities.",
+      "location": "170, 7th main, 5th Cross, Narayana Nagar, Near Mango Grove Apartment, B.C.M.C Layout, Bengaluru - 560062",
+      "duration": "11:00 AM followed by Lunch",
+      "status": "Completed"
+    },
+    {
+      "day": "",
+      "month-year": "",
+      "title": "Health Screening — TBA",
+      "description": "Annual health screening for all students. Date will be announced soon.",
+      "location": "BSS Campus",
+      "duration": "",
+      "status": "TBA"
+    },
+    {
+      "day": "15",
+      "month-year": "Oct 2025",
+      "title": "Library Inauguration",
+      "description": "Formal opening of the new reading room and library resources.",
+      "location": "Main Hall",
+      "duration": "",
+      "status": "Completed"
+    },
+    {
+      "day": "05",
+      "month-year": "Dec 2025",
+      "title": "Winter Clothing Drive",
+      "description": "Collecting warm clothes and blankets for distribution.",
+      "location": "",
+      "duration": "10:00 AM – 4:00 PM",
+      "status": ""
+    },
+    {
+      "day": "08",
+      "month-year": "Oct 2025",
+      "title": "Emergency Food Relief",
+      "description": "Distributed 10,000 food packages to families affected by flooding.",
+      "location": "Southeast Region",
+      "duration": "",
+      "status": "Completed"
+    },
+    {
+      "day": "12",
+      "month-year": "Jan 2026",
+      "title": "Annual Sports Day",
+      "description": "Track & field, team games, and community lunch.",
+      "location": "BSS Grounds",
+      "duration": "",
+      "status": "Postponed"
+    },
+    {
+      "day": "18",
+      "month-year": "Nov 2025",
+      "title": "Volunteer Orientation",
+      "description": "Onboarding for new volunteers; roles, responsibilities, and safety briefing.",
+      "location": "Training Room A",
+      "duration": "2:00 PM – 4:00 PM",
+      "status": ""
+    },
+    {
+      "day": "20",
+      "month-year": "Nov 2025",
+      "title": "Community Health Talk",
+      "description": "Session by a visiting physician on preventive care and nutrition.",
+      "location": "Auditorium",
+      "duration": "11:00 AM – 12:00 PM",
+      "status": "Cancelled"
+    }
+  ]
+}

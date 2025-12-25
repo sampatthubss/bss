@@ -1,0 +1,44 @@
+[
+  {
+    "folder": "assets/img/video-gallery",
+    "name": "video-gallery1.mp4",
+    "title": "Our Students exercising",
+    "description": "Our students indulging in physical activity trained by an expert PT",
+    "alt": "Our Students exercising"
+  },
+  {
+    "folder": "assets/img/video-gallery",
+    "name": "video-gallery3.mp4",
+    "title": "Prayer time",
+    "description": "Our students offerring prayers to Lord Krishna",
+    "alt": "Prayer time"
+  },
+  {
+    "folder": "assets/img/video-gallery",
+    "name": "video-gallery4.mp4",
+    "title": "Ganesha & Deepawali",
+    "description": "Our Students listening to Ramesh Sir",
+    "alt": "Ganesha & Deepawali"
+  },
+  {
+    "folder": "assets/img/video-gallery",
+    "name": "video-gallery5.mp4",
+    "title": "An artisit in the making",
+    "description": "One of our Student's drama act",
+    "alt": "An artisit in the making"
+  },
+  {
+    "folder": "assets/img/video-gallery",
+    "name": "video-gallery6.mp4",
+    "title": "Gauri Habba",
+    "description": "Ladies oferring prayers to Goddess Gauri",
+    "alt": "Gauri Habba"
+  },
+  {
+    "folder": "assets/img/video-gallery",
+    "name": "video-gallery2.mp4",
+    "title": "Our Students playing football",
+    "description": "Eveyone wants to become a Messi",
+    "alt": "Our Students playing football"
+  }
+]

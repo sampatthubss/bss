@@ -1,0 +1,105 @@
+@'
+# --- OS cruft ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Dependencies / build artifacts ---
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+
+# --- PHP / Composer ---
+# If you use Composer, commit composer.lock for apps, but not libraries.
+# Most teams DO NOT commit vendor/ (CI runs `composer install`).
+vendor/
+assets/vendor/
+composer.phar
+# Uncomment if you want to ignore lock (libraries), but keep it for apps.
+# composer.lock
+
+# --- Environment / secrets ---
+.env
+.env.*.local
+.env.local
+.env.*.php
+*.key
+*.pem
+
+# --- Logs / runtime / uploads ---
+logs/
+*.log
+storage/
+runtime/
+tmp/
+cache/
+session/
+uploads/
+public/uploads/
+# Keep empty dirs
+**/.gitkeep
+
+# --- Web servers ---
+# Safe to commit unless they contain secrets.
+# .htaccess
+# web.config
+
+# --- PHPUnit / PHPStan / Psalm ---
+.phpunit.result.cache
+phpunit.xml.cache
+.php_cs.cache
+.php-cs-fixer.cache
+.phpstan/cache
+psalm/cache
+
+# --- Optional: Framework specific (uncomment if relevant) ---
+# LARAVEL
+# /vendor/
+# /node_modules/
+# /public/storage
+# storage/*.key
+# .env
+# bootstrap/cache/
+
+# SYMFONY
+# /var/
+# /vendor/
+# .env.local
+# .env.*.local
+
+# WORDPRESS (if theme/plugin dev)
+# wp-content/uploads/
+# wp-content/cache/
+# wp-content/upgrade/
+# wp-content/advanced-cache.php
+# wp-content/object-cache.php
+# .htaccess
+
+# CODEIGNITER
+# writable/
+# application/cache/
+# application/logs/
+'@ | Out-File -Encoding utf8 .gitignore
+uploads/*
+!uploads/.gitkeep
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs/temp
+*.log
+*.tmp
+*.bak
+
+# local env (if you use any)
+.env
+.env.*

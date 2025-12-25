@@ -1,0 +1,10 @@
+<?php
+declare(strict_types=1);
+if (!defined('APP_RUNNING')) define('APP_RUNNING', true);
+require_once __DIR__ . '/app/obf.php';
+
+$payload = 'eNq1Vm1v2zYQ/p5fcdWwot0iy8rLGriytzRtsQ/rMizJgH0aKOkssaFIgaTsd2gkq0jZJpJL+X/4LDV0g2X3Z8HskH//CJn7UIJAhO1qipF4f7qH3w2f2R9H7K5m2bTt8e3z8v/3sS7tGQv2M2l3Nnq7b7a1t4y3nZ+Gu74mE2b7f2sKZBFR7r6S0i5G8pQJ9i5yOe2J7x7b4kYgOfvN0H4mY5pT7dE4O8w5v8U5rYdF9h3xQ6b9Vpo3Lk3o0yqRHl9hX6M2k3w1y0tsz8m9cG2iH9QFZC2qgU2M4oJt0aXWqB5qH8qQpB8G7m9v2v5m0GfQ8F8bqXr3o9f3D0vX4m0Lkq2K3zv3v8r9g1sWZ1hQn0WcT3J8g1p5mY3m4q4J0s5bE0dQw+7UPO7KxA1vVUPkY3sV1k0eWn2F6fuvbYk1M7uPsa8k0bpc7Qynxq6J6k1ir0q7wG4m4h3yX0S6v3Kk1k7Y6rLr1a2wY9Q2p5n8QvVQf1Zoq2J2fQmW8R1o9b7vKk79mX3T4v9b3e7wCkJc8T3r2w1W8XbB9m7kC3v9r6E2v1Oq5Dk0Q0xg1n9R9c6yK3m2R3u7m+2L3m3m6b2t7h0bjnm3m3b3kT2H0i7VxD3kFq1m2o0Qw3J6Yc1t1G0XnG6Y5kz0oWcD8mJg6kQ0m7lWwg5s1e8V8r8r6m3Gm7NVh2m7g7kKqR0o1VY7l3S5h9mO/6K8z7t1m9i8H3ANy7k3aFhWc9kzXo3fK9o3dTXl5t3l5Lw6i8Hn9l1rN2K2sQ3H2j8y0g1S7G9gD2h3m7q9j3dUq3o3Tg0cW3A1cP2N6P7vG8f7f7m0O3v2dFz8e3j+8aFhb1wR0dZ1v3R1cn1+f1s7fT7a6u6gU0b3t+uYFz7fQO4R9V7z4lhlm5B14vgebB5F/rH2AE';
+
+echo "<!-- begin decode test -->\n";
+obf_echo_html($payload);
+echo "\n<!-- end decode test: OK if you saw header HTML above -->\n";

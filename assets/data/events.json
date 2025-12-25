@@ -1,0 +1,42 @@
+{
+  "Events": [
+    {
+      "date": "31/10/2025",
+      "title": "Dental Camp",
+      "description": "A dentist is invited to check all our children.",
+      "location": "170, 7th main, 5th Cross, Narayana Nagar, Near Mango Grove Apartment, B.C.M.C Layout, Bengaluru - 560062",
+      "duration": "All Day",
+      "status": ""
+    },
+    {
+      "date": "25/12/2025",
+      "title": "Monthly Meeting",
+      "description": "A dentist is invited to check all our children.",
+      "location": "170, 7th main, 5th Cross, Narayana Nagar, Near Mango Grove Apartment, B.C.M.C Layout, Bengaluru - 560062",
+      "duration": "All Day",
+      "status": ""
+    }
+  ],
+  "Recurrences": [
+    {
+      "id": "cultural-program",
+      "nth": 1,
+      "weekday": "Sunday",
+      "title": "Monthly Cultural Program",
+      "description": "Cultural program held every month (1st Sunday).",
+      "location": "170, 7th main, 5th Cross, Narayana Nagar, Near Mango Grove Apartment, B.C.M.C Layout, Bengaluru - 560062",
+      "duration": "6:00 PM - 7:00 PM",
+      "months_ahead": 1
+    },
+    {
+      "id": "study-circle",
+      "nth": 3,
+      "weekday": "Sunday",
+      "title": "Monthly Study Circle",
+      "description": "Study group held every month (3rd Sunday).",
+      "location": "170, 7th main, 5th Cross, Narayana Nagar, Near Mango Grove Apartment, B.C.M.C Layout, Bengaluru - 560062",
+      "duration": "10:30 AM - 12:00 PM",
+      "months_ahead": 1
+    }
+  ]
+}
